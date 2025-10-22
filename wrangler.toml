@@ -1,0 +1,12 @@
+name = "mario-portfolio"
+type = "javascript"
+account_id = ""
+workers_dev = true
+route = ""
+zone_id = ""
+
+[env.production]
+name = "mario-portfolio-prod"
+route = ""
+zone_id = ""
+
